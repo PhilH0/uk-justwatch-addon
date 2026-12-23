@@ -1,0 +1,22 @@
+{
+  "id": "uk.justwatch.weekly.shows",
+  "version": "1.0.0",
+  "name": "JustWatch UK",
+  "description": "JustWatch's UK TV streaming chart for this week, refreshed daily. Unofficial.",
+  "resources": [
+    "catalog"
+  ],
+  "types": [
+    "series"
+  ],
+  "idPrefixes": [
+    "tt"
+  ],
+  "catalogs": [
+    {
+      "type": "series",
+      "id": "justwatch_gb_shows_week",
+      "name": "UK TV chart this week"
+    }
+  ]
+}
